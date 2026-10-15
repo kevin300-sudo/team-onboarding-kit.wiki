@@ -1,0 +1,1 @@
+Bienvenue sur le wiki du kit d'onboarding. Cet espace rassemble des notes libres qui complètent la documentation du dépot. Pour les procédures officielles, se référer au dossier docs du dépot.
